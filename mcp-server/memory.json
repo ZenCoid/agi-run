@@ -1,0 +1,307 @@
+{
+  "history": [
+    {
+      "time": "2026-05-20 17:09:18.176424",
+      "reddit": {
+        "detail": "Not Found"
+      },
+      "arxiv": {
+        "detail": "Not Found"
+      }
+    },
+    {
+      "time": "2026-05-20 17:10:10.517254",
+      "reddit": {
+        "detail": "Not Found"
+      },
+      "arxiv": {
+        "detail": "Not Found"
+      },
+      "analysis": {
+        "mode": "delta_analysis",
+        "new_reddit_posts": [],
+        "new_arxiv_papers": [],
+        "insight": "No major signal shift detected vs previous run"
+      }
+    },
+    {
+      "timestamp": "2026-05-20T12:11:43.874966",
+      "reddit": {
+        "detail": "Not Found"
+      },
+      "arxiv": {
+        "detail": "Not Found"
+      }
+    },
+    {
+      "timestamp": "2026-05-20T17:15:02.032132",
+      "reddit": {
+        "tool": "reddit_fetch",
+        "count": 5,
+        "data": [
+          {
+            "title": "\u201cAI vs Creativity\u201d from a pro-AI greedy corpo",
+            "author": "s1n0d3utscht3k",
+            "upvotes": 894,
+            "comments": 170,
+            "url": "https://v.redd.it/pzv3jtzdu62h1"
+          },
+          {
+            "title": "Google I/O 2026 confirms AI companies are creating their own bubble narrative",
+            "author": "hatekhyr",
+            "upvotes": 37,
+            "comments": 16,
+            "url": "https://www.reddit.com/r/artificial/comments/1tif4el/google_io_2026_confirms_ai_companies_are_creating/"
+          },
+          {
+            "title": "Barnes &amp; Noble CEO backs selling AI-written books in stores",
+            "author": "esporx",
+            "upvotes": 28,
+            "comments": 9,
+            "url": "https://www.the-independent.com/arts-entertainment/books/news/barnes-and-noble-james-daunt-ai-books-b2978925.html"
+          },
+          {
+            "title": "Give back my em-dashes!",
+            "author": "Quadrature_Strat",
+            "upvotes": 115,
+            "comments": 87,
+            "url": "https://www.reddit.com/r/artificial/comments/1thvyif/give_back_my_emdashes/"
+          },
+          {
+            "title": "Financial compliance infrastructure as the blueprint for AI agent accountability \u2014 prior art survey included",
+            "author": "thesavdawg",
+            "upvotes": 2,
+            "comments": 3,
+            "url": "https://ssavitt.substack.com/p/the-blueprint-already-exists-financial"
+          }
+        ]
+      },
+      "arxiv": {
+        "tool": "arxiv_search",
+        "query": "ai",
+        "count": 5,
+        "data": [
+          {
+            "title": "AI prediction leads people to forgo guaranteed rewards",
+            "summary": "Artificial intelligence (AI) is understood to affect the content of people's decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI can also change how people decide. In this paradigm, belief in predictive authority can lead individ",
+            "link": "http://arxiv.org/abs/2603.28944v1"
+          },
+          {
+            "title": "Foundations of GenIR",
+            "summary": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand ne",
+            "link": "http://arxiv.org/abs/2501.02842v1"
+          },
+          {
+            "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+            "summary": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over ",
+            "link": "http://arxiv.org/abs/2601.16513v1"
+          },
+          {
+            "title": "Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI",
+            "summary": "This paper presents a novel approach to scientific discovery using an artificial intelligence (AI) environment known as ChatGPT, developed by OpenAI. This is the first paper entirely generated with outputs from ChatGPT. We demonstrate how ChatGPT can be instructed through a gamification environment ",
+            "link": "http://arxiv.org/abs/2308.12400v1"
+          },
+          {
+            "title": "Meaningful human control: actionable properties for AI system development",
+            "summary": "How can humans remain in control of artificial intelligence (AI)-based systems designed to perform tasks autonomously? Such systems are increasingly ubiquitous, creating benefits - but also undesirable situations where moral responsibility for their actions cannot be properly attributed to any parti",
+            "link": "http://arxiv.org/abs/2112.01298v2"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-05-20T12:25:49.552422+00:00",
+      "reddit_count": 5,
+      "arxiv_count": 5,
+      "top_reddit": "\u201cAI vs Creativity\u201d from a pro-AI greedy corpo",
+      "top_arxiv": "AI prediction leads people to forgo guaranteed rewards",
+      "analysis": {
+        "keywords": [
+          "creativity\u201d",
+          "pro-ai",
+          "greedy",
+          "corpo",
+          "google",
+          "confirms",
+          "companies",
+          "creating",
+          "their",
+          "bubble",
+          "narrative",
+          "barnes",
+          "&amp;",
+          "noble",
+          "backs",
+          "selling",
+          "ai-written",
+          "books",
+          "stores",
+          "em-dashes!",
+          "feels",
+          "tooling",
+          "evolving",
+          "faster",
+          "developer",
+          "experience",
+          "lately",
+          "content",
+          "prediction",
+          "leads"
+        ],
+        "trend": "Big Tech AI race",
+        "delta_mode": "initial_run",
+        "delta_insight": "baseline established"
+      }
+    },
+    {
+      "timestamp": "2026-05-20T12:30:57.572238+00:00",
+      "reddit_count": 0,
+      "arxiv_count": 0,
+      "trend": "unknown"
+    },
+    {
+      "timestamp": "2026-05-20T12:32:23.307528+00:00",
+      "reddit_count": 0,
+      "arxiv_count": 0,
+      "trend": "unknown"
+    },
+    {
+      "timestamp": "2026-05-20T12:32:39.416355+00:00",
+      "reddit_count": 0,
+      "arxiv_count": 0,
+      "trend": "unknown"
+    }
+  ],
+  "summary": {
+    "mode": "delta_analysis",
+    "new_reddit_posts": [],
+    "new_arxiv_papers": [],
+    "insight": "No major signal shift detected vs previous run"
+  },
+  "latest": {
+    "timestamp": "2026-05-20T17:15:02.032132",
+    "reddit": {
+      "tool": "reddit_fetch",
+      "count": 5,
+      "data": [
+        {
+          "title": "\u201cAI vs Creativity\u201d from a pro-AI greedy corpo",
+          "author": "s1n0d3utscht3k",
+          "upvotes": 894,
+          "comments": 170,
+          "url": "https://v.redd.it/pzv3jtzdu62h1"
+        },
+        {
+          "title": "Google I/O 2026 confirms AI companies are creating their own bubble narrative",
+          "author": "hatekhyr",
+          "upvotes": 37,
+          "comments": 16,
+          "url": "https://www.reddit.com/r/artificial/comments/1tif4el/google_io_2026_confirms_ai_companies_are_creating/"
+        },
+        {
+          "title": "Barnes &amp; Noble CEO backs selling AI-written books in stores",
+          "author": "esporx",
+          "upvotes": 28,
+          "comments": 9,
+          "url": "https://www.the-independent.com/arts-entertainment/books/news/barnes-and-noble-james-daunt-ai-books-b2978925.html"
+        },
+        {
+          "title": "Give back my em-dashes!",
+          "author": "Quadrature_Strat",
+          "upvotes": 115,
+          "comments": 87,
+          "url": "https://www.reddit.com/r/artificial/comments/1thvyif/give_back_my_emdashes/"
+        },
+        {
+          "title": "Financial compliance infrastructure as the blueprint for AI agent accountability \u2014 prior art survey included",
+          "author": "thesavdawg",
+          "upvotes": 2,
+          "comments": 3,
+          "url": "https://ssavitt.substack.com/p/the-blueprint-already-exists-financial"
+        }
+      ]
+    },
+    "arxiv": {
+      "tool": "arxiv_search",
+      "query": "ai",
+      "count": 5,
+      "data": [
+        {
+          "title": "AI prediction leads people to forgo guaranteed rewards",
+          "summary": "Artificial intelligence (AI) is understood to affect the content of people's decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI can also change how people decide. In this paradigm, belief in predictive authority can lead individ",
+          "link": "http://arxiv.org/abs/2603.28944v1"
+        },
+        {
+          "title": "Foundations of GenIR",
+          "summary": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand ne",
+          "link": "http://arxiv.org/abs/2501.02842v1"
+        },
+        {
+          "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+          "summary": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over ",
+          "link": "http://arxiv.org/abs/2601.16513v1"
+        },
+        {
+          "title": "Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI",
+          "summary": "This paper presents a novel approach to scientific discovery using an artificial intelligence (AI) environment known as ChatGPT, developed by OpenAI. This is the first paper entirely generated with outputs from ChatGPT. We demonstrate how ChatGPT can be instructed through a gamification environment ",
+          "link": "http://arxiv.org/abs/2308.12400v1"
+        },
+        {
+          "title": "Meaningful human control: actionable properties for AI system development",
+          "summary": "How can humans remain in control of artificial intelligence (AI)-based systems designed to perform tasks autonomously? Such systems are increasingly ubiquitous, creating benefits - but also undesirable situations where moral responsibility for their actions cannot be properly attributed to any parti",
+          "link": "http://arxiv.org/abs/2112.01298v2"
+        }
+      ]
+    }
+  },
+  "last_run": {
+    "timestamp": "2026-05-20T12:25:49.552422+00:00",
+    "reddit_count": 5,
+    "arxiv_count": 5,
+    "top_reddit": "\u201cAI vs Creativity\u201d from a pro-AI greedy corpo",
+    "top_arxiv": "AI prediction leads people to forgo guaranteed rewards",
+    "analysis": {
+      "keywords": [
+        "creativity\u201d",
+        "pro-ai",
+        "greedy",
+        "corpo",
+        "google",
+        "confirms",
+        "companies",
+        "creating",
+        "their",
+        "bubble",
+        "narrative",
+        "barnes",
+        "&amp;",
+        "noble",
+        "backs",
+        "selling",
+        "ai-written",
+        "books",
+        "stores",
+        "em-dashes!",
+        "feels",
+        "tooling",
+        "evolving",
+        "faster",
+        "developer",
+        "experience",
+        "lately",
+        "content",
+        "prediction",
+        "leads"
+      ],
+      "trend": "Big Tech AI race",
+      "delta_mode": "initial_run",
+      "delta_insight": "baseline established"
+    }
+  },
+  "seen_titles": [],
+  "trend_log": [
+    "unknown",
+    "unknown",
+    "unknown"
+  ]
+}
